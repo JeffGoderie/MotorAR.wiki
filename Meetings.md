@@ -6,7 +6,7 @@ To obtain a finalised product that is in line with the wishes of the different s
 **Date and time:** (16/11/2016 11:00-11:10)
 **People present:** Jeffrey Goderie, Rustam Alashrafov, Marina Cidota (commissioner)
 
-* Informed commissioner on the change in synopsis selection procedure. (See [meeting 4](#Meeting 4))
+* Informed commissioner on the change in synopsis selection procedure. (See [meeting 4](#meeting-4))
 * Commissioner will discuss with her colleague to select preferred synopsis.
 * Commissioner will meet up with therapist at Leiden University to discuss suggested synopses and measurement.
 * Commissioner was confused by our last email (regarding synopsis and wiki). As a result we revised our mailing strategy.
