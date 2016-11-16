@@ -1,1 +1,1 @@
-Status
+In order to keep an eye on the status of the project this page has been called to life. It consists of a [Project status](#Project Status) and a [Personal status](#Personal Status) on a weekly basis.
