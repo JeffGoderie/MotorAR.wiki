@@ -28,6 +28,7 @@ We came up with 3 possible design ideas for the game:
 * Card-based game
 * Gardening game
 * Painting game
+
 ##Personal Status
 ###Week 9
 ####Jeffrey Goderie
