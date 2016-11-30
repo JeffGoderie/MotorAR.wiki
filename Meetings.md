@@ -2,6 +2,32 @@ To obtain a finalised product that is in line with the wishes of the different s
 
 ##Meeting History (newest first)
 
+###Meeting 8
+**Date and time:** (29/11/2016 9:00-9:40)
+**People present:** Lu Lui, Marina Cidota (commissioner)
+
+
+###Meeting 7
+**Date and time:** (21/11/2016 10:30-10:45)
+**People present:** Jeffrey Goderie, Rafael Bidarra (instructor)
+
+* Discussed Game Synopses Feedback
+* Informed instructor that we preferred the gardening game.
+* Instructor informed us that he missed the fun/game element of the gardening game.
+* Instructor informed us that he saw more potential in the drawing game.
+* Instructor pointed us to alternative techniques (e.g. [ToverTafel](http://activecues.com/en/)) 
+
+#####Remarks
+As a result of [meeting 6](#meeting-6) we decided to go with the virtual gardening game, but based on the feedback from the instructor, and the feedback of commissioner 2 (Stephan), we re-evaluated the decision, and chose the painting game instead.
+
+###Meeting 6
+**Date and time:** (21/11/2016 9:00-9:30)
+**People present:** Rustam Alashrafov, Pieter Jockin, Lu Liu, Xin Liu and Marina Cidota (commissioner)
+
+* Discussed Game Synopses Feedback
+* Selected a synopsis to start working on, the virtual garden game
+* Received the Leap Motion
+
 ###Meeting 5
 **Date and time:** (16/11/2016 11:00-11:10)
 **People present:** Jeffrey Goderie, Rustam Alashrafov, Marina Cidota (commissioner)
