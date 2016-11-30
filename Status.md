@@ -1,4 +1,4 @@
-In order to keep an eye on the status of the project this page has been called to life. It consists of a [Project Status](#project-status) and a [Personal Status](#personal-status) on a weekly basis (latest first).
+In order to keep an eye on the status of the project this page has been called to life. It consists of a [Project Status](#project-status) and a [Personal Status](#personal-status) on a weekly basis (latest first). Week 1 and 2 have been omitted from the personal status as the whole team worked on the same elements during those weeks.
 
 | Project Status| Personal Status|
 | ------------- |-------------|
