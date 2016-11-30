@@ -71,13 +71,17 @@ We came up with 3 possible design ideas for the game:
 * Finished first 3D model with the respective 2D drawing.
 * Implemented basic area selecting mechanism inside Unity.
 * Working on designing more 3D models and extending the overall functionality inside Unity.
+
 ####Rustam Alashrafov
 * Created initial prototype environment to test LeapMotion Controller in.
 * Managed to detect pinch gesture.
 * Working on LeapMotion controller, trying to detect tapping gesture.
+
 ####Pieter Jockin
 * Working on integrating the feedback on the design document into the design document.
+
 ####Lu Liu
 * Investigating the AR elements.
+
 ####Xin Liu
 * Investigating the AR elements.
