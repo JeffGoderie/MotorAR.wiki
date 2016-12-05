@@ -4,7 +4,7 @@ To obtain a finalised product that is in line with the wishes of the different s
 
 ###Meeting 8
 **Date and time:** (29/11/2016 9:00-9:40)
-**People present:** Lu Lui, Marina Cidota (commissioner)
+**People present:** Lu Liu, Marina Cidota (commissioner)
 
 
 ###Meeting 7
