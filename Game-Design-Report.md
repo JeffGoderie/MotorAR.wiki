@@ -1,5 +1,5 @@
-Augmented Reality for Motor Function Assessment
-Game Design Report
+##Augmented Reality for Motor Function Assessment
+#Game Design Report
 
 
 
