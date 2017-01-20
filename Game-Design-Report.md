@@ -21,14 +21,22 @@
 
 ###ChiroChroma
 ###Project Team
-Producer: Pieter Jockin (1399268) \\
-Lead Developer: Rustam Alashrafov (4626761) \\
-Lead Designer: Xin Liu (4623886) \\
-Lead Artist: Jeffrey Goderie (4006232) \\
-Communicator: Lu Liu (4621832) \\
-Interaction Designer: Rustam Alashrafov (4626761) \\
-Quality Assurance:Pieter Jockin (1399268) \\
-FX: Lu Liu (4621832) \\
+Producer: Pieter Jockin (1399268) 
+
+Lead Developer: Rustam Alashrafov (4626761) 
+
+Lead Designer: Xin Liu (4623886) 
+
+Lead Artist: Jeffrey Goderie (4006232) 
+
+Communicator: Lu Liu (4621832) 
+
+Interaction Designer: Rustam Alashrafov (4626761) 
+
+Quality Assurance:Pieter Jockin (1399268) 
+
+FX: Lu Liu (4621832) 
+
 
 
 
@@ -113,11 +121,16 @@ The therapist’s assessment panel allows the therapist to visually inspect the 
 
 ###Game requirements
 ####Hardware requirements
-Augmented Reality Headset \br
-Leap Motion - The choice for leap motion was not our own, it was supplied with the AR headset. Beside this fact, it is an excellent and affordable motion tracking camera and one of the best available for general purpose motion tracking.\
-DirectX11 Compatible Graphics Card\
-4GB RAM\
-Dual-Core CPU\
+Augmented Reality Headset 
+
+Leap Motion - The choice for leap motion was not our own, it was supplied with the AR headset. Beside this fact, it is an excellent and affordable motion tracking camera and one of the best available for general purpose motion tracking.
+
+DirectX11 Compatible Graphics Card
+
+4GB RAM
+
+Dual-Core CPU
+
 
 ####Game engine
 The game runs on the Unity3D engine. Combining AR with Leap Motion restricted this project to one of three game engines, Unity, Unreal and CryEngine. The game design does not pose strict requirements on the game engine so either of the three would be fit for the purpose. Based on these points, for this project Unity was selected because our team has experience using this engine. The engine capabilities and the language is well known to the team giving a strong basis to build the game.
