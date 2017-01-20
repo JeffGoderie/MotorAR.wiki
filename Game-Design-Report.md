@@ -93,9 +93,9 @@ The planes can be filled with colour by the player. After the player has selecte
 
 ####Stage two
 After the player is satisfied with the colouring the player can advance to stage two of the game. In this stage the player will get three attempts to shoot the ball at a target disc and hit it as close to the centre as possible. The rules for stage two are simple, pull and release the ball to shoot it as close to the centre of the target disc while accounting for gravitational pull.
-*Moving to stage two
+* Moving to stage two
 To signal that that the player has completed drawing, the player is required to hold their hand in front of the Leap Motion camera with their palm facing it for three seconds
-*Shooting the ball
+* Shooting the ball
 The ball is suspended in the centre of the table; to shoot it the player has to grasp it, pull it back and release to shoot. The angle from the origin to where the ball is released determines the direction of the trajectory. The further the player pulls the ball before releasing the more powerful the shot is.
 
 ####Performance measures and player feedback
@@ -113,7 +113,7 @@ The therapist’s assessment panel allows the therapist to visually inspect the 
 
 ###Game requirements
 ####Hardware requirements
-Augmented Reality Headset\
+Augmented Reality Headset br>
 Leap Motion - The choice for leap motion was not our own, it was supplied with the AR headset. Beside this fact, it is an excellent and affordable motion tracking camera and one of the best available for general purpose motion tracking.\
 DirectX11 Compatible Graphics Card\
 4GB RAM\
