@@ -113,7 +113,7 @@ The therapist’s assessment panel allows the therapist to visually inspect the 
 
 ###Game requirements
 ####Hardware requirements
-Augmented Reality Headset br>
+Augmented Reality Headset \br
 Leap Motion - The choice for leap motion was not our own, it was supplied with the AR headset. Beside this fact, it is an excellent and affordable motion tracking camera and one of the best available for general purpose motion tracking.\
 DirectX11 Compatible Graphics Card\
 4GB RAM\
