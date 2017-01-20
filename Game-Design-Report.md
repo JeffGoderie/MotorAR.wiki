@@ -21,14 +21,14 @@
 
 ###ChiroChroma
 ###Project Team
-###Producer: Pieter Jockin (1399268)
-###Lead Developer: Rustam Alashrafov (4626761)
-###Lead Designer: Xin Liu (4623886)
-###Lead Artist: Jeffrey Goderie (4006232)
-###Communicator: Lu Liu (4621832)
-###Interaction Designer: Rustam Alashrafov (4626761)
-###Quality Assurance:Pieter Jockin (1399268)
-###SFX: Lu Liu (4621832)
+Producer: Pieter Jockin (1399268) \\
+Lead Developer: Rustam Alashrafov (4626761) \\
+Lead Designer: Xin Liu (4623886) \\
+Lead Artist: Jeffrey Goderie (4006232) \\
+Communicator: Lu Liu (4621832) \\
+Interaction Designer: Rustam Alashrafov (4626761) \\
+Quality Assurance:Pieter Jockin (1399268) \\
+FX: Lu Liu (4621832) \\
 
 
 
